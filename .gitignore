@@ -3,6 +3,7 @@ venv/
 env/
 .venv/
 
+
 # Служебные файлы PyCharm
 .idea/
 __pycache__/

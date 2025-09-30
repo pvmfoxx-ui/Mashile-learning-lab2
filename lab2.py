@@ -63,6 +63,7 @@ def main():
     plt.tight_layout()
     plt.show()
 
+
     print("\n4. Статистические характеристики:")
     print("=" * 40)
 
